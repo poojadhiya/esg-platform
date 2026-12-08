@@ -1,0 +1,5 @@
+{
+  "_comment": "Rename to taxonomy_extra.json to add metrics WITHOUT changing code. dim = energy | volume | mass | emissions | currency | count",
+  "lost_time_injuries": {"label": "Number of lost time injuries", "dim": "count", "kw": ["lost time injuries", "lost time injury count"], "neg": []},
+  "hazardous_waste": {"label": "Hazardous waste generated", "dim": "mass", "kw": ["hazardous waste generated", "hazardous waste"], "neg": []}
+}

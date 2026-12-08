@@ -1,0 +1,76 @@
+{
+  "rules": [
+    {
+      "id": "BRSR-P6-E1",
+      "framework": "BRSR",
+      "description": "Disclose total energy / electricity consumption",
+      "metric_keys": [
+        "electricity_consumption",
+        "total_energy_consumption"
+      ],
+      "applicable": true,
+      "material": true
+    },
+    {
+      "id": "BRSR-P6-E3",
+      "framework": "BRSR",
+      "description": "Disclose water withdrawal",
+      "metric_keys": [
+        "water_withdrawal"
+      ],
+      "applicable": true,
+      "material": true
+    },
+    {
+      "id": "BRSR-P6-E7a",
+      "framework": "BRSR",
+      "description": "Disclose Scope 1 emissions",
+      "metric_keys": [
+        "scope1_emissions"
+      ],
+      "applicable": true,
+      "material": true
+    },
+    {
+      "id": "BRSR-P6-E7b",
+      "framework": "BRSR",
+      "description": "Disclose Scope 2 emissions",
+      "metric_keys": [
+        "scope2_emissions"
+      ],
+      "applicable": true,
+      "material": true
+    },
+    {
+      "id": "BRSR-P6-E9",
+      "framework": "BRSR",
+      "description": "Disclose waste generated",
+      "metric_keys": [
+        "waste_generated"
+      ],
+      "applicable": true,
+      "material": true
+    },
+    {
+      "id": "IFRS-S2-29a3",
+      "framework": "IFRS S2",
+      "description": "Disclose Scope 3 emissions",
+      "metric_keys": [
+        "scope3_emissions"
+      ],
+      "applicable": true,
+      "material": false
+    },
+    {
+      "id": "EXAMPLE-LIMIT",
+      "framework": "Custom",
+      "description": "Example limit rule: water consumption must not exceed max (edit/remove)",
+      "metric_keys": [
+        "water_consumption"
+      ],
+      "applicable": false,
+      "material": true,
+      "max_norm_value": 1000000
+    }
+  ]
+}

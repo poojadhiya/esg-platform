@@ -1,0 +1,14 @@
+question_contains,expected_value,expected_unit
+total electricity consumption in FY 2023-24,12450,MWh
+renewable sources,3110,MWh
+total energy consumption,215400,GJ
+diesel consumption,85,kL
+total water withdrawal,148000,kL
+total water consumption,96500,kL
+total waste generated,1840,tonnes
+Scope 1,4120,tCO2e
+Scope 2,9980,tCO2e
+total number of employees,4210,count
+female employees,812,count
+revenue from operations,2350,INR crore
+total electricity consumption in FY 2022-23,11900,MWh

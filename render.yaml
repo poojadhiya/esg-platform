@@ -1,0 +1,12 @@
+# Render.com blueprint: New + > Blueprint > connect the GitHub repo
+services:
+  - type: web
+    name: trace-esg
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false          # paste in the Render dashboard (optional)
+      - key: LLM_MODEL
+        value: claude-sonnet-4-6

@@ -1,0 +1,45 @@
+{
+  "mode": "LLM OFF (regex + structured Excel)",
+  "documents": 10,
+  "duplicates_detected": 2,
+  "evidence_chunks": 5020,
+  "metrics_extracted": 22,
+  "questions_total": 72,
+  "numeric_questions": 60,
+  "qualitative_questions": 12,
+  "numeric_correct": 57,
+  "numeric_accuracy": 0.95,
+  "numeric_missed_or_empty": 0,
+  "numeric_needs_review_or_conflict": 6,
+  "confidently_wrong_autofilled": 0,
+  "qualitative_false_autofills": 0,
+  "conflicts_detected": 1,
+  "agents_completed": 12,
+  "workflow_seconds": 18.49,
+  "total_seconds": 18.89,
+  "slowest_agents": [
+    [
+      "orchestrator",
+      18.49
+    ],
+    [
+      "document_extraction",
+      17.12
+    ],
+    [
+      "esg_mapping",
+      1.01
+    ]
+  ],
+  "scores_from_evaluate()": {
+    "run_id": 1,
+    "autofill_accuracy": 0.95,
+    "autofill_ground_truth_rows": 60,
+    "evidence_coverage": 0.8333,
+    "validation_pass_rate": 0.9,
+    "questions_total": 72,
+    "questions_answered": 60
+  }
+}
+
+missed by metric: {}

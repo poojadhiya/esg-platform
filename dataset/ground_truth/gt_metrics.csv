@@ -1,0 +1,16 @@
+metric_key,value,unit,year
+electricity_consumption,12450,MWh,2024
+renewable_electricity,3110,MWh,2024
+diesel_consumption,85,kL,2024
+water_withdrawal,148000,kL,2024
+waste_generated,1840,tonnes,2024
+scope1_emissions,4120,tCO2e,2024
+scope2_emissions,9980,tCO2e,2024
+electricity_consumption,11900,MWh,2023
+scope1_emissions,4350,tCO2e,2023
+scope2_emissions,9720,tCO2e,2023
+water_consumption,96500,kL,2024
+total_energy_consumption,215400,GJ,2024
+total_employees,4210,count,2024
+female_employees,812,count,2024
+revenue,2350,INR crore,2024

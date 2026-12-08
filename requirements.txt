@@ -1,0 +1,13 @@
+# core
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+openpyxl>=3.1
+pymupdf>=1.24
+python-docx>=1.1
+# OCR for scanned PDFs (also needs the Tesseract binary: Dockerfile installs it)
+pytesseract>=0.3.10
+pillow>=10.0
+# optional semantic embeddings (then set USE_EMBEDDINGS=1) - large download, leave commented unless needed
+# sentence-transformers>=2.7
+# numpy>=1.26
