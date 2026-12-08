@@ -7,8 +7,8 @@ Upload sustainability reports and a **blank buyer ESG questionnaire**. Twelve co
 
 | | |
 |---|---|
-| Live demo | `<paste your deployed URL here>` |
-| Demo video | `<paste your video link here>` |
+| Live demo | https://esg-platform-ci3o.onrender.com |
+| Demo video | https://drive.google.com/drive/folders/193uAxr-FsK3rBcwufl5hYu09cYBsKlKr?usp=drive_link |
 
 ## 1. Problem and solution
 
